@@ -45,7 +45,7 @@ namespace Proyecto2.Controllers
                 estado = estado
             });
         }
-        [Authorize(Roles = "Administrador")]
+        [Authorize]
         [HttpGet("ObtenerEstadosProyecto")]
         public IActionResult ObtenerEstadosProyecto()
         {

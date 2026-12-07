@@ -59,6 +59,9 @@ builder.Services.AddScoped<BdConnection>();
 builder.Services.AddScoped<UsuarioData>();
 builder.Services.AddScoped<CatalogoData>();
 builder.Services.AddScoped<ProyectoData>();
+builder.Services.AddScoped<TareaData>();
+
+
 var app = builder.Build();
 
 app.UseHttpsRedirection();
