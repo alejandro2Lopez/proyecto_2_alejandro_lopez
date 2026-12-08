@@ -60,7 +60,7 @@ namespace Proyecto2.Controllers
                 });
             }
         }
-        [Authorize(Roles = "Administrador")]
+      
         [HttpGet("ObtenerUsuarios")]
         public IActionResult ObtenerUsuarios()
         {
